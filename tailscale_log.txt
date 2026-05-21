@@ -1,0 +1,11 @@
+2026/05/17 08:02:29 logtail started
+2026/05/17 08:02:29 Program starting: v1.80.2-t62b8bf6a0-g3c35ee987, Go 1.23.5: []string{"./tailscaled"}
+2026/05/17 08:02:29 LogID: 1e12cb57ece085e5172428e5f5f0bd85341b7bcfa22e902fca06b0ee6670c9cd
+2026/05/17 08:02:29 logpolicy: using system state directory "/var/lib/tailscale"
+2026/05/17 08:02:29 dns: resolvedIsActuallyResolver error: resolv.conf doesn't point to systemd-resolved; points to [127.0.0.53 168.63.129.16]
+2026/05/17 08:02:29 dns: [rc=resolved resolved=not-in-use ret=direct]
+2026/05/17 08:02:29 dns: using "direct" mode
+2026/05/17 08:02:29 dns: using *dns.directManager
+2026/05/17 08:02:29 flushing log.
+2026/05/17 08:02:29 logger closing down
+2026/05/17 08:02:29 safesocket.Listen: /var/run/tailscale/tailscaled.sock: address already in use
